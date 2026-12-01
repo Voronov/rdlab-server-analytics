@@ -4,7 +4,7 @@ trackVisitors = 0
 # cat=basic; type=boolean; label=Count countries and regions: Looks up the client IP address in a local GeoIP database (MaxMind DB format) and stores only the country code and the region name. The IP address is neither stored nor sent anywhere. Needs the database (see "GeoIP database") and the real client IP.
 geoLocation = 0
 
-# cat=basic; type=string; label=GeoIP database: Path to a .mmdb file (MaxMind DB format, e.g. DB-IP City Lite or MaxMind GeoLite2 City), absolute or relative to the project root.
+# cat=basic; type=string; label=GeoIP database: Path to a .mmdb file, absolute or relative to the project root. The command rdlab:serveranalytics:geoip downloads the free "IP to City Lite" database of DB-IP (CC BY 4.0) to this path; GeoLite2 City or Country of MaxMind work as well.
 geoIpDatabase = var/rdlab_server_analytics/dbip-city-lite.mmdb
 
 # cat=basic; type=boolean; label=Only count browser navigations: Counts a request only when it carries the fetch metadata headers "Sec-Fetch-Mode: navigate" and "Sec-Fetch-Dest: document" that every current browser sends. Filters most bots, scanners and monitoring tools.
