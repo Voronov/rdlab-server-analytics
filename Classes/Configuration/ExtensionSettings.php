@@ -55,6 +55,11 @@ final class ExtensionSettings
         return max(0, (int)($this->get('dailyRetentionDays') ?? 0));
     }
 
+    public function isPageModuleStatisticsEnabled(): bool
+    {
+        return (bool)($this->get('pageModuleStatistics') ?? true);
+    }
+
     private function get(string $path): mixed
     {
         try {

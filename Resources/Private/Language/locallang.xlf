@@ -162,6 +162,21 @@
             <trans-unit id="privacy.note" resname="privacy.note">
                 <source>Counted on the server for requests from browsers: no cookies, no JavaScript, no stored IP addresses (countries and regions are looked up in a local database). Bots, prefetches and logged-in backend users are not counted. The figures are updated every 10 minutes.</source>
             </trans-unit>
+            <trans-unit id="pageModule.title" resname="pageModule.title">
+                <source>Page views</source>
+            </trans-unit>
+            <trans-unit id="pageModule.last7" resname="pageModule.last7">
+                <source>Last 7 days:</source>
+            </trans-unit>
+            <trans-unit id="pageModule.last30" resname="pageModule.last30">
+                <source>Last 30 days:</source>
+            </trans-unit>
+            <trans-unit id="pageModule.visitors30" resname="pageModule.visitors30">
+                <source>Visitors (30 days):</source>
+            </trans-unit>
+            <trans-unit id="pageModule.open" resname="pageModule.open">
+                <source>Analytics</source>
+            </trans-unit>
             <trans-unit id="button.csvDaily" resname="button.csvDaily">
                 <source>CSV per day</source>
             </trans-unit>

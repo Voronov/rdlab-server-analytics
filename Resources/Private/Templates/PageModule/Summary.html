@@ -1,0 +1,19 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+      xmlns:core="http://typo3.org/ns/TYPO3/CMS/Core/ViewHelpers"
+      data-namespace-typo3-fluid="true">
+<f:variable name="lll" value="LLL:EXT:rdlab_server_analytics/Resources/Private/Language/locallang.xlf:" />
+<div class="rdlab-sa-page-summary card mb-3">
+    <div class="card-body">
+        <div class="rdlab-sa-page-summary__numbers">
+            <strong><f:translate key="{lll}pageModule.title" /></strong>
+            <span><f:translate key="{lll}pageModule.last7" /> <strong>{views7 -> f:format.number(decimals: 0, thousandsSeparator: ' ')}</strong></span>
+            <span><f:translate key="{lll}pageModule.last30" /> <strong>{views30 -> f:format.number(decimals: 0, thousandsSeparator: ' ')}</strong></span>
+            <f:if condition="{visitorsEnabled}">
+                <span><f:translate key="{lll}pageModule.visitors30" /> <strong>{visitors30 -> f:format.number(decimals: 0, thousandsSeparator: ' ')}</strong></span>
+            </f:if>
+            <a href="{moduleUri}" class="btn btn-default btn-sm"><core:icon identifier="rdlab-server-analytics-module" size="small" /> <f:translate key="{lll}pageModule.open" /></a>
+        </div>
+        {chart -> f:format.raw()}
+    </div>
+</div>
+</html>

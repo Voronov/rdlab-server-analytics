@@ -18,3 +18,6 @@ rawRetentionDays = 30
 
 # cat=basic; type=int+; label=Daily totals retention (days): Daily totals older than this are deleted. 0 keeps them forever.
 dailyRetentionDays = 0
+
+# cat=basic; type=boolean; label=Show statistics in the page module: Shows a summary above the content of each page to users who may open the analytics module.
+pageModuleStatistics = 1
