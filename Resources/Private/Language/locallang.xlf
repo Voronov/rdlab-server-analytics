@@ -177,6 +177,45 @@
             <trans-unit id="pageModule.open" resname="pageModule.open">
                 <source>Analytics</source>
             </trans-unit>
+            <trans-unit id="widget.group" resname="widget.group">
+                <source>Server analytics</source>
+            </trans-unit>
+            <trans-unit id="widget.empty" resname="widget.empty">
+                <source>No data yet.</source>
+            </trans-unit>
+            <trans-unit id="widget.viewsPerDay.title" resname="widget.viewsPerDay.title">
+                <source>Page views per day</source>
+            </trans-unit>
+            <trans-unit id="widget.viewsPerDay.description" resname="widget.viewsPerDay.description">
+                <source>Page views of the last 30 days on all sites you have access to.</source>
+            </trans-unit>
+            <trans-unit id="widget.viewsLastWeek.title" resname="widget.viewsLastWeek.title">
+                <source>Page views (7 days)</source>
+            </trans-unit>
+            <trans-unit id="widget.viewsLastWeek.subtitle" resname="widget.viewsLastWeek.subtitle">
+                <source>All sites you have access to</source>
+            </trans-unit>
+            <trans-unit id="widget.viewsLastWeek.description" resname="widget.viewsLastWeek.description">
+                <source>Total page views of the last 7 days.</source>
+            </trans-unit>
+            <trans-unit id="widget.topPages.title" resname="widget.topPages.title">
+                <source>Top pages (7 days)</source>
+            </trans-unit>
+            <trans-unit id="widget.topPages.description" resname="widget.topPages.description">
+                <source>The 10 pages with the most page views in the last 7 days.</source>
+            </trans-unit>
+            <trans-unit id="widget.notFound.title" resname="widget.notFound.title">
+                <source>Pages not found (7 days)</source>
+            </trans-unit>
+            <trans-unit id="widget.notFound.description" resname="widget.notFound.description">
+                <source>Addresses that visitors opened in the last 7 days and that do not exist.</source>
+            </trans-unit>
+            <trans-unit id="widget.sites.title" resname="widget.sites.title">
+                <source>Page views per site (30 days)</source>
+            </trans-unit>
+            <trans-unit id="widget.sites.description" resname="widget.sites.description">
+                <source>Page views of the last 30 days per site.</source>
+            </trans-unit>
             <trans-unit id="button.csvDaily" resname="button.csvDaily">
                 <source>CSV per day</source>
             </trans-unit>
@@ -203,6 +242,12 @@
             </trans-unit>
             <trans-unit id="geo.attribution" resname="geo.attribution">
                 <source>IP geolocation by DB-IP</source>
+            </trans-unit>
+            <trans-unit id="widget.countries.title" resname="widget.countries.title">
+                <source>Countries (30 days)</source>
+            </trans-unit>
+            <trans-unit id="widget.countries.description" resname="widget.countries.description">
+                <source>Page views of the last 30 days per country.</source>
             </trans-unit>
         </body>
     </file>

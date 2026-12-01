@@ -6,7 +6,8 @@ services:
 
   RDLAB\ServerAnalytics\:
     resource: '../Classes/*'
-    exclude: '../Classes/{Tracking/Hit.php,Statistics/Period.php}'
+    # needs EXT:dashboard, registered in Services.php when it is installed
+    exclude: '../Classes/{Dashboard,Tracking/Hit.php,Statistics/Period.php}'
 
   RDLAB\ServerAnalytics\Middleware\PageviewTracker:
     public: true

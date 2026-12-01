@@ -29,9 +29,11 @@
         "phpunit/phpunit": "^11.5",
         "typo3/testing-framework": "^9.2",
         "phpstan/phpstan": "^2.1",
-        "typo3/coding-standards": "^0.8"
+        "typo3/coding-standards": "^0.8",
+        "typo3/cms-dashboard": "^13.4"
     },
     "suggest": {
+        "typo3/cms-dashboard": "Adds dashboard widgets with page views, top pages and pages not found",
         "typo3/cms-redirects": "Lets editors create a redirect straight from the list of pages not found",
         "typo3/cms-scheduler": "Runs the aggregation and the clean-up of raw page views on a schedule"
     },
