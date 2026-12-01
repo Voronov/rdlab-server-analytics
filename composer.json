@@ -32,6 +32,7 @@
         "typo3/coding-standards": "^0.8"
     },
     "suggest": {
+        "typo3/cms-redirects": "Lets editors create a redirect straight from the list of pages not found",
         "typo3/cms-scheduler": "Runs the aggregation and the clean-up of raw page views on a schedule"
     },
     "autoload": {

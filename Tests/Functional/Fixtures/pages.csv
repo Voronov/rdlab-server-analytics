@@ -1,0 +1,6 @@
+"pages"
+,"uid","pid","title","doktype","is_siteroot","hidden","deleted","perms_userid","perms_groupid","perms_user","perms_group","perms_everybody"
+,1,0,"Home",1,1,0,0,1,1,31,31,0
+,5,1,"About us",1,0,0,0,1,1,31,31,0
+,6,5,"Team",1,0,1,0,1,1,31,31,0
+,7,1,"Contact",1,0,0,0,1,1,31,31,0

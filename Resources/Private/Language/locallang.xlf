@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" datatype="plaintext" original="EXT:rdlab_server_analytics/Resources/Private/Language/locallang.xlf" date="2026-12-01T12:00:00Z" product-name="rdlab_server_analytics">
+        <header/>
+        <body>
+            <trans-unit id="module.title" resname="module.title">
+                <source>Analytics</source>
+            </trans-unit>
+            <trans-unit id="overview.title" resname="overview.title">
+                <source>All sites</source>
+            </trans-unit>
+            <trans-unit id="overview.intro" resname="overview.intro">
+                <source>Page views of the last %d days on all sites you have access to. Select a page in the page tree to see one site or page.</source>
+            </trans-unit>
+            <trans-unit id="scope.site" resname="scope.site">
+                <source>Whole site, last %d days.</source>
+            </trans-unit>
+            <trans-unit id="scope.subtree" resname="scope.subtree">
+                <source>This page and its subpages on %s, last %d days.</source>
+            </trans-unit>
+            <trans-unit id="message.noAccess" resname="message.noAccess">
+                <source>You have no access to this page.</source>
+            </trans-unit>
+            <trans-unit id="message.noSite" resname="message.noSite">
+                <source>This page does not belong to a site configuration.</source>
+            </trans-unit>
+            <trans-unit id="summary.views" resname="summary.views">
+                <source>Page views</source>
+            </trans-unit>
+            <trans-unit id="summary.visitors" resname="summary.visitors">
+                <source>Visitors</source>
+            </trans-unit>
+            <trans-unit id="summary.visitors.hint" resname="summary.visitors.hint">
+                <source>Each visitor is counted once per day</source>
+            </trans-unit>
+            <trans-unit id="summary.perDay" resname="summary.perDay">
+                <source>Page views per day</source>
+            </trans-unit>
+            <trans-unit id="summary.change" resname="summary.change">
+                <source>%s %% compared to the previous period</source>
+            </trans-unit>
+            <trans-unit id="summary.noPrevious" resname="summary.noPrevious">
+                <source>No data for the previous period</source>
+            </trans-unit>
+            <trans-unit id="summary.notFound" resname="summary.notFound">
+                <source>Pages not found (404)</source>
+            </trans-unit>
+            <trans-unit id="chart.tooltip" resname="chart.tooltip">
+                <source>%s: %d page views</source>
+            </trans-unit>
+            <trans-unit id="chart.tooltip.visitors" resname="chart.tooltip.visitors">
+                <source>%s: %d page views, %d visitors</source>
+            </trans-unit>
+            <trans-unit id="tab.pages" resname="tab.pages">
+                <source>Pages</source>
+            </trans-unit>
+            <trans-unit id="tab.notfound" resname="tab.notfound">
+                <source>Not found (404)</source>
+            </trans-unit>
+            <trans-unit id="tab.forbidden" resname="tab.forbidden">
+                <source>Access denied (403)</source>
+            </trans-unit>
+            <trans-unit id="tab.technology" resname="tab.technology">
+                <source>Devices and browsers</source>
+            </trans-unit>
+            <trans-unit id="tab.notfound.intro" resname="tab.notfound.intro">
+                <source>Addresses that visitors opened in a browser and that do not exist. Bots are not included, so these are mostly broken links.</source>
+            </trans-unit>
+            <trans-unit id="tab.notfound.empty" resname="tab.notfound.empty">
+                <source>No visitor opened a page that does not exist in this period.</source>
+            </trans-unit>
+            <trans-unit id="tab.forbidden.intro" resname="tab.forbidden.intro">
+                <source>Addresses where visitors were denied access.</source>
+            </trans-unit>
+            <trans-unit id="tab.forbidden.empty" resname="tab.forbidden.empty">
+                <source>No visitor was denied access in this period.</source>
+            </trans-unit>
+            <trans-unit id="column.page" resname="column.page">
+                <source>Page</source>
+            </trans-unit>
+            <trans-unit id="column.path" resname="column.path">
+                <source>Address</source>
+            </trans-unit>
+            <trans-unit id="column.site" resname="column.site">
+                <source>Site</source>
+            </trans-unit>
+            <trans-unit id="column.views" resname="column.views">
+                <source>Page views</source>
+            </trans-unit>
+            <trans-unit id="column.hits" resname="column.hits">
+                <source>Requests</source>
+            </trans-unit>
+            <trans-unit id="column.visitors" resname="column.visitors">
+                <source>Visitors</source>
+            </trans-unit>
+            <trans-unit id="list.empty" resname="list.empty">
+                <source>No page views in this period.</source>
+            </trans-unit>
+            <trans-unit id="list.noSites" resname="list.noSites">
+                <source>There are no sites you have access to.</source>
+            </trans-unit>
+            <trans-unit id="list.deletedPage" resname="list.deletedPage">
+                <source>Deleted page #%d</source>
+            </trans-unit>
+            <trans-unit id="list.hidden" resname="list.hidden">
+                <source>hidden</source>
+            </trans-unit>
+            <trans-unit id="action.drilldown" resname="action.drilldown">
+                <source>Show the statistics of this page and its subpages</source>
+            </trans-unit>
+            <trans-unit id="action.pageModule" resname="action.pageModule">
+                <source>Open in the page module</source>
+            </trans-unit>
+            <trans-unit id="action.createRedirect" resname="action.createRedirect">
+                <source>Create redirect</source>
+            </trans-unit>
+            <trans-unit id="technology.device" resname="technology.device">
+                <source>Devices</source>
+            </trans-unit>
+            <trans-unit id="technology.browser" resname="technology.browser">
+                <source>Browsers</source>
+            </trans-unit>
+            <trans-unit id="technology.os" resname="technology.os">
+                <source>Operating systems</source>
+            </trans-unit>
+            <trans-unit id="device.desktop" resname="device.desktop">
+                <source>Desktop</source>
+            </trans-unit>
+            <trans-unit id="device.mobile" resname="device.mobile">
+                <source>Mobile</source>
+            </trans-unit>
+            <trans-unit id="device.tablet" resname="device.tablet">
+                <source>Tablet</source>
+            </trans-unit>
+            <trans-unit id="pagination.first" resname="pagination.first">
+                <source>First page</source>
+            </trans-unit>
+            <trans-unit id="pagination.previous" resname="pagination.previous">
+                <source>Previous page</source>
+            </trans-unit>
+            <trans-unit id="pagination.next" resname="pagination.next">
+                <source>Next page</source>
+            </trans-unit>
+            <trans-unit id="pagination.last" resname="pagination.last">
+                <source>Last page</source>
+            </trans-unit>
+            <trans-unit id="pagination.info" resname="pagination.info">
+                <source>Page %d of %d (%d entries)</source>
+            </trans-unit>
+            <trans-unit id="period.label" resname="period.label">
+                <source>Period</source>
+            </trans-unit>
+            <trans-unit id="period.days" resname="period.days">
+                <source>Last %d days</source>
+            </trans-unit>
+            <trans-unit id="button.csv" resname="button.csv">
+                <source>Download CSV</source>
+            </trans-unit>
+            <trans-unit id="button.reload" resname="button.reload">
+                <source>Reload</source>
+            </trans-unit>
+            <trans-unit id="privacy.note" resname="privacy.note">
+                <source>Counted on the server for requests from browsers: no cookies, no JavaScript, no stored IP addresses (countries and regions are looked up in a local database). Bots, prefetches and logged-in backend users are not counted. The figures are updated every 10 minutes.</source>
+            </trans-unit>
+            <trans-unit id="button.csvDaily" resname="button.csvDaily">
+                <source>CSV per day</source>
+            </trans-unit>
+            <trans-unit id="tab.countries" resname="tab.countries">
+                <source>Countries</source>
+            </trans-unit>
+            <trans-unit id="tab.regions" resname="tab.regions">
+                <source>Regions</source>
+            </trans-unit>
+            <trans-unit id="column.countries" resname="column.countries">
+                <source>Country</source>
+            </trans-unit>
+            <trans-unit id="column.regions" resname="column.regions">
+                <source>Region</source>
+            </trans-unit>
+            <trans-unit id="column.share" resname="column.share">
+                <source>Share</source>
+            </trans-unit>
+            <trans-unit id="location.unknown" resname="location.unknown">
+                <source>Unknown</source>
+            </trans-unit>
+            <trans-unit id="location.unknownRegion" resname="location.unknownRegion">
+                <source>region unknown</source>
+            </trans-unit>
+            <trans-unit id="geo.attribution" resname="geo.attribution">
+                <source>IP geolocation by DB-IP</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>
