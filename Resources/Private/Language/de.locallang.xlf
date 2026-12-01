@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="de" datatype="plaintext" original="EXT:rdlab_server_analytics/Resources/Private/Language/locallang.xlf" date="2026-12-01T12:00:00Z" product-name="rdlab_server_analytics">
+        <header/>
+        <body>
+            <trans-unit id="module.title" resname="module.title">
+                <source>Analytics</source>
+                <target>Statistik</target>
+            </trans-unit>
+            <trans-unit id="overview.title" resname="overview.title">
+                <source>All sites</source>
+                <target>Alle Websites</target>
+            </trans-unit>
+            <trans-unit id="overview.intro" resname="overview.intro">
+                <source>Page views of the last %d days on all sites you have access to. Select a page in the page tree to see one site or page.</source>
+                <target>Seitenaufrufe der letzten %d Tage auf allen Websites, auf die Sie Zugriff haben. Wählen Sie eine Seite im Seitenbaum, um eine einzelne Website oder Seite zu sehen.</target>
+            </trans-unit>
+            <trans-unit id="scope.site" resname="scope.site">
+                <source>Whole site, last %d days.</source>
+                <target>Gesamte Website, letzte %d Tage.</target>
+            </trans-unit>
+            <trans-unit id="scope.subtree" resname="scope.subtree">
+                <source>This page and its subpages on %s, last %d days.</source>
+                <target>Diese Seite und ihre Unterseiten auf %s, letzte %d Tage.</target>
+            </trans-unit>
+            <trans-unit id="message.noAccess" resname="message.noAccess">
+                <source>You have no access to this page.</source>
+                <target>Sie haben keinen Zugriff auf diese Seite.</target>
+            </trans-unit>
+            <trans-unit id="message.noSite" resname="message.noSite">
+                <source>This page does not belong to a site configuration.</source>
+                <target>Diese Seite gehört zu keiner Site-Konfiguration.</target>
+            </trans-unit>
+            <trans-unit id="summary.views" resname="summary.views">
+                <source>Page views</source>
+                <target>Seitenaufrufe</target>
+            </trans-unit>
+            <trans-unit id="summary.visitors" resname="summary.visitors">
+                <source>Visitors</source>
+                <target>Besucher</target>
+            </trans-unit>
+            <trans-unit id="summary.visitors.hint" resname="summary.visitors.hint">
+                <source>Each visitor is counted once per day</source>
+                <target>Jeder Besucher wird einmal pro Tag gezählt</target>
+            </trans-unit>
+            <trans-unit id="summary.perDay" resname="summary.perDay">
+                <source>Page views per day</source>
+                <target>Seitenaufrufe pro Tag</target>
+            </trans-unit>
+            <trans-unit id="summary.change" resname="summary.change">
+                <source>%s %% compared to the previous period</source>
+                <target>%s %% im Vergleich zum vorherigen Zeitraum</target>
+            </trans-unit>
+            <trans-unit id="summary.noPrevious" resname="summary.noPrevious">
+                <source>No data for the previous period</source>
+                <target>Keine Daten für den vorherigen Zeitraum</target>
+            </trans-unit>
+            <trans-unit id="summary.notFound" resname="summary.notFound">
+                <source>Pages not found (404)</source>
+                <target>Nicht gefundene Seiten (404)</target>
+            </trans-unit>
+            <trans-unit id="chart.tooltip" resname="chart.tooltip">
+                <source>%s: %d page views</source>
+                <target>%s: %d Seitenaufrufe</target>
+            </trans-unit>
+            <trans-unit id="chart.tooltip.visitors" resname="chart.tooltip.visitors">
+                <source>%s: %d page views, %d visitors</source>
+                <target>%s: %d Seitenaufrufe, %d Besucher</target>
+            </trans-unit>
+            <trans-unit id="tab.pages" resname="tab.pages">
+                <source>Pages</source>
+                <target>Seiten</target>
+            </trans-unit>
+            <trans-unit id="tab.notfound" resname="tab.notfound">
+                <source>Not found (404)</source>
+                <target>Nicht gefunden (404)</target>
+            </trans-unit>
+            <trans-unit id="tab.forbidden" resname="tab.forbidden">
+                <source>Access denied (403)</source>
+                <target>Zugriff verweigert (403)</target>
+            </trans-unit>
+            <trans-unit id="tab.technology" resname="tab.technology">
+                <source>Devices and browsers</source>
+                <target>Geräte und Browser</target>
+            </trans-unit>
+            <trans-unit id="tab.notfound.intro" resname="tab.notfound.intro">
+                <source>Addresses that visitors opened in a browser and that do not exist. Bots are not included, so these are mostly broken links.</source>
+                <target>Adressen, die Besucher im Browser aufgerufen haben und die es nicht gibt. Bots sind nicht enthalten, es handelt sich also meist um defekte Links.</target>
+            </trans-unit>
+            <trans-unit id="tab.notfound.empty" resname="tab.notfound.empty">
+                <source>No visitor opened a page that does not exist in this period.</source>
+                <target>In diesem Zeitraum hat kein Besucher eine nicht vorhandene Seite aufgerufen.</target>
+            </trans-unit>
+            <trans-unit id="tab.forbidden.intro" resname="tab.forbidden.intro">
+                <source>Addresses where visitors were denied access.</source>
+                <target>Adressen, bei denen Besuchern der Zugriff verweigert wurde.</target>
+            </trans-unit>
+            <trans-unit id="tab.forbidden.empty" resname="tab.forbidden.empty">
+                <source>No visitor was denied access in this period.</source>
+                <target>In diesem Zeitraum wurde keinem Besucher der Zugriff verweigert.</target>
+            </trans-unit>
+            <trans-unit id="column.page" resname="column.page">
+                <source>Page</source>
+                <target>Seite</target>
+            </trans-unit>
+            <trans-unit id="column.path" resname="column.path">
+                <source>Address</source>
+                <target>Adresse</target>
+            </trans-unit>
+            <trans-unit id="column.site" resname="column.site">
+                <source>Site</source>
+                <target>Website</target>
+            </trans-unit>
+            <trans-unit id="column.views" resname="column.views">
+                <source>Page views</source>
+                <target>Seitenaufrufe</target>
+            </trans-unit>
+            <trans-unit id="column.hits" resname="column.hits">
+                <source>Requests</source>
+                <target>Aufrufe</target>
+            </trans-unit>
+            <trans-unit id="column.visitors" resname="column.visitors">
+                <source>Visitors</source>
+                <target>Besucher</target>
+            </trans-unit>
+            <trans-unit id="list.empty" resname="list.empty">
+                <source>No page views in this period.</source>
+                <target>Keine Seitenaufrufe in diesem Zeitraum.</target>
+            </trans-unit>
+            <trans-unit id="list.noSites" resname="list.noSites">
+                <source>There are no sites you have access to.</source>
+                <target>Es gibt keine Websites, auf die Sie Zugriff haben.</target>
+            </trans-unit>
+            <trans-unit id="list.deletedPage" resname="list.deletedPage">
+                <source>Deleted page #%d</source>
+                <target>Gelöschte Seite #%d</target>
+            </trans-unit>
+            <trans-unit id="list.hidden" resname="list.hidden">
+                <source>hidden</source>
+                <target>versteckt</target>
+            </trans-unit>
+            <trans-unit id="action.drilldown" resname="action.drilldown">
+                <source>Show the statistics of this page and its subpages</source>
+                <target>Statistik dieser Seite und ihrer Unterseiten anzeigen</target>
+            </trans-unit>
+            <trans-unit id="action.pageModule" resname="action.pageModule">
+                <source>Open in the page module</source>
+                <target>Im Seitenmodul öffnen</target>
+            </trans-unit>
+            <trans-unit id="action.createRedirect" resname="action.createRedirect">
+                <source>Create redirect</source>
+                <target>Weiterleitung anlegen</target>
+            </trans-unit>
+            <trans-unit id="technology.device" resname="technology.device">
+                <source>Devices</source>
+                <target>Geräte</target>
+            </trans-unit>
+            <trans-unit id="technology.browser" resname="technology.browser">
+                <source>Browsers</source>
+                <target>Browser</target>
+            </trans-unit>
+            <trans-unit id="technology.os" resname="technology.os">
+                <source>Operating systems</source>
+                <target>Betriebssysteme</target>
+            </trans-unit>
+            <trans-unit id="device.desktop" resname="device.desktop">
+                <source>Desktop</source>
+                <target>Desktop</target>
+            </trans-unit>
+            <trans-unit id="device.mobile" resname="device.mobile">
+                <source>Mobile</source>
+                <target>Smartphone</target>
+            </trans-unit>
+            <trans-unit id="device.tablet" resname="device.tablet">
+                <source>Tablet</source>
+                <target>Tablet</target>
+            </trans-unit>
+            <trans-unit id="pagination.first" resname="pagination.first">
+                <source>First page</source>
+                <target>Erste Seite</target>
+            </trans-unit>
+            <trans-unit id="pagination.previous" resname="pagination.previous">
+                <source>Previous page</source>
+                <target>Vorherige Seite</target>
+            </trans-unit>
+            <trans-unit id="pagination.next" resname="pagination.next">
+                <source>Next page</source>
+                <target>Nächste Seite</target>
+            </trans-unit>
+            <trans-unit id="pagination.last" resname="pagination.last">
+                <source>Last page</source>
+                <target>Letzte Seite</target>
+            </trans-unit>
+            <trans-unit id="pagination.info" resname="pagination.info">
+                <source>Page %d of %d (%d entries)</source>
+                <target>Seite %d von %d (%d Einträge)</target>
+            </trans-unit>
+            <trans-unit id="period.label" resname="period.label">
+                <source>Period</source>
+                <target>Zeitraum</target>
+            </trans-unit>
+            <trans-unit id="period.days" resname="period.days">
+                <source>Last %d days</source>
+                <target>Letzte %d Tage</target>
+            </trans-unit>
+            <trans-unit id="button.csv" resname="button.csv">
+                <source>Download CSV</source>
+                <target>CSV herunterladen</target>
+            </trans-unit>
+            <trans-unit id="button.reload" resname="button.reload">
+                <source>Reload</source>
+                <target>Neu laden</target>
+            </trans-unit>
+            <trans-unit id="privacy.note" resname="privacy.note">
+                <source>Counted on the server for requests from browsers: no cookies, no JavaScript, no stored IP addresses (countries and regions are looked up in a local database). Bots, prefetches and logged-in backend users are not counted. The figures are updated every 10 minutes.</source>
+                <target>Auf dem Server gezählt, nur Aufrufe aus Browsern: keine Cookies, kein JavaScript, keine gespeicherten IP-Adressen (Länder und Regionen werden in einer lokalen Datenbank nachgeschlagen). Bots, Prefetches und angemeldete Backend-Benutzer werden nicht gezählt. Die Zahlen werden alle 10 Minuten aktualisiert.</target>
+            </trans-unit>
+            <trans-unit id="pageModule.title" resname="pageModule.title">
+                <source>Page views</source>
+                <target>Seitenaufrufe</target>
+            </trans-unit>
+            <trans-unit id="pageModule.last7" resname="pageModule.last7">
+                <source>Last 7 days:</source>
+                <target>Letzte 7 Tage:</target>
+            </trans-unit>
+            <trans-unit id="pageModule.last30" resname="pageModule.last30">
+                <source>Last 30 days:</source>
+                <target>Letzte 30 Tage:</target>
+            </trans-unit>
+            <trans-unit id="pageModule.visitors30" resname="pageModule.visitors30">
+                <source>Visitors (30 days):</source>
+                <target>Besucher (30 Tage):</target>
+            </trans-unit>
+            <trans-unit id="pageModule.open" resname="pageModule.open">
+                <source>Analytics</source>
+                <target>Statistik</target>
+            </trans-unit>
+            <trans-unit id="widget.group" resname="widget.group">
+                <source>Server analytics</source>
+                <target>Server-Statistik</target>
+            </trans-unit>
+            <trans-unit id="widget.empty" resname="widget.empty">
+                <source>No data yet.</source>
+                <target>Noch keine Daten.</target>
+            </trans-unit>
+            <trans-unit id="widget.viewsPerDay.title" resname="widget.viewsPerDay.title">
+                <source>Page views per day</source>
+                <target>Seitenaufrufe pro Tag</target>
+            </trans-unit>
+            <trans-unit id="widget.viewsPerDay.description" resname="widget.viewsPerDay.description">
+                <source>Page views of the last 30 days on all sites you have access to.</source>
+                <target>Seitenaufrufe der letzten 30 Tage auf allen Websites, auf die Sie Zugriff haben.</target>
+            </trans-unit>
+            <trans-unit id="widget.viewsLastWeek.title" resname="widget.viewsLastWeek.title">
+                <source>Page views (7 days)</source>
+                <target>Seitenaufrufe (7 Tage)</target>
+            </trans-unit>
+            <trans-unit id="widget.viewsLastWeek.subtitle" resname="widget.viewsLastWeek.subtitle">
+                <source>All sites you have access to</source>
+                <target>Alle Websites, auf die Sie Zugriff haben</target>
+            </trans-unit>
+            <trans-unit id="widget.viewsLastWeek.description" resname="widget.viewsLastWeek.description">
+                <source>Total page views of the last 7 days.</source>
+                <target>Summe der Seitenaufrufe der letzten 7 Tage.</target>
+            </trans-unit>
+            <trans-unit id="widget.topPages.title" resname="widget.topPages.title">
+                <source>Top pages (7 days)</source>
+                <target>Meistbesuchte Seiten (7 Tage)</target>
+            </trans-unit>
+            <trans-unit id="widget.topPages.description" resname="widget.topPages.description">
+                <source>The 10 pages with the most page views in the last 7 days.</source>
+                <target>Die 10 Seiten mit den meisten Aufrufen in den letzten 7 Tagen.</target>
+            </trans-unit>
+            <trans-unit id="widget.notFound.title" resname="widget.notFound.title">
+                <source>Pages not found (7 days)</source>
+                <target>Nicht gefundene Seiten (7 Tage)</target>
+            </trans-unit>
+            <trans-unit id="widget.notFound.description" resname="widget.notFound.description">
+                <source>Addresses that visitors opened in the last 7 days and that do not exist.</source>
+                <target>Adressen, die Besucher in den letzten 7 Tagen aufgerufen haben und die es nicht gibt.</target>
+            </trans-unit>
+            <trans-unit id="widget.sites.title" resname="widget.sites.title">
+                <source>Page views per site (30 days)</source>
+                <target>Seitenaufrufe pro Website (30 Tage)</target>
+            </trans-unit>
+            <trans-unit id="widget.sites.description" resname="widget.sites.description">
+                <source>Page views of the last 30 days per site.</source>
+                <target>Seitenaufrufe der letzten 30 Tage pro Website.</target>
+            </trans-unit>
+            <trans-unit id="button.csvDaily" resname="button.csvDaily">
+                <source>CSV per day</source>
+                <target>CSV pro Tag</target>
+            </trans-unit>
+            <trans-unit id="tab.countries" resname="tab.countries">
+                <source>Countries</source>
+                <target>Länder</target>
+            </trans-unit>
+            <trans-unit id="tab.regions" resname="tab.regions">
+                <source>Regions</source>
+                <target>Regionen</target>
+            </trans-unit>
+            <trans-unit id="column.countries" resname="column.countries">
+                <source>Country</source>
+                <target>Land</target>
+            </trans-unit>
+            <trans-unit id="column.regions" resname="column.regions">
+                <source>Region</source>
+                <target>Region</target>
+            </trans-unit>
+            <trans-unit id="column.share" resname="column.share">
+                <source>Share</source>
+                <target>Anteil</target>
+            </trans-unit>
+            <trans-unit id="location.unknown" resname="location.unknown">
+                <source>Unknown</source>
+                <target>Unbekannt</target>
+            </trans-unit>
+            <trans-unit id="location.unknownRegion" resname="location.unknownRegion">
+                <source>region unknown</source>
+                <target>Region unbekannt</target>
+            </trans-unit>
+            <trans-unit id="geo.attribution" resname="geo.attribution">
+                <source>IP geolocation by DB-IP</source>
+                <target>IP-Geolokalisierung von DB-IP</target>
+            </trans-unit>
+            <trans-unit id="widget.countries.title" resname="widget.countries.title">
+                <source>Countries (30 days)</source>
+                <target>Länder (30 Tage)</target>
+            </trans-unit>
+            <trans-unit id="widget.countries.description" resname="widget.countries.description">
+                <source>Page views of the last 30 days per country.</source>
+                <target>Seitenaufrufe der letzten 30 Tage pro Land.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>
