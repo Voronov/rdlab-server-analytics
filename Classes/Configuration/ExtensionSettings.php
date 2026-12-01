@@ -42,6 +42,19 @@ final class ExtensionSettings
         return trim((string)($this->get('excludedIps') ?? ''));
     }
 
+    public function getRawRetentionDays(): int
+    {
+        return max(1, (int)($this->get('rawRetentionDays') ?? 30));
+    }
+
+    /**
+     * 0 = keep daily totals forever.
+     */
+    public function getDailyRetentionDays(): int
+    {
+        return max(0, (int)($this->get('dailyRetentionDays') ?? 0));
+    }
+
     private function get(string $path): mixed
     {
         try {

@@ -6,13 +6,20 @@ services:
 
   RDLAB\ServerAnalytics\:
     resource: '../Classes/*'
-    exclude: '../Classes/Tracking/Hit.php'
+    exclude: '../Classes/{Tracking/Hit.php,Statistics/Period.php}'
 
   RDLAB\ServerAnalytics\Middleware\PageviewTracker:
     public: true
 
   RDLAB\ServerAnalytics\Middleware\PageviewCollector:
     public: true
+
+  RDLAB\ServerAnalytics\Command\AggregateCommand:
+    tags:
+      - name: console.command
+        command: 'rdlab:serveranalytics:aggregate'
+        description: 'Build the daily page view totals and delete raw page views older than the retention'
+        schedulable: true
 
   RDLAB\ServerAnalytics\Command\GeoIpUpdateCommand:
     tags:

@@ -12,3 +12,9 @@ requireFetchMetadata = 1
 
 # cat=basic; type=string; label=Excluded IP addresses: Comma separated list of IP addresses or ranges that are never counted, e.g. your office network. Wildcards and CIDR notation are allowed (192.168.*, 10.0.0.0/8, 2001:db8::/32).
 excludedIps =
+
+# cat=basic; type=int+; label=Raw data retention (days): Single page views are deleted after this many days. Daily totals are kept.
+rawRetentionDays = 30
+
+# cat=basic; type=int+; label=Daily totals retention (days): Daily totals older than this are deleted. 0 keeps them forever.
+dailyRetentionDays = 0
