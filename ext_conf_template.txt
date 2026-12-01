@@ -1,0 +1,14 @@
+# cat=basic; type=boolean; label=Count unique visitors: Stores a hash of IP address, user agent, site and a random salt that is replaced every day. The salt is never stored longer than the day, so the hash cannot be traced back to a person or linked across days. Check with your data protection officer before enabling. Needs the real client IP (configure reverseProxyIP behind a load balancer).
+trackVisitors = 0
+
+# cat=basic; type=boolean; label=Count countries and regions: Looks up the client IP address in a local GeoIP database (MaxMind DB format) and stores only the country code and the region name. The IP address is neither stored nor sent anywhere. Needs the database (see "GeoIP database") and the real client IP.
+geoLocation = 0
+
+# cat=basic; type=string; label=GeoIP database: Path to a .mmdb file (MaxMind DB format, e.g. DB-IP City Lite or MaxMind GeoLite2 City), absolute or relative to the project root.
+geoIpDatabase = var/rdlab_server_analytics/dbip-city-lite.mmdb
+
+# cat=basic; type=boolean; label=Only count browser navigations: Counts a request only when it carries the fetch metadata headers "Sec-Fetch-Mode: navigate" and "Sec-Fetch-Dest: document" that every current browser sends. Filters most bots, scanners and monitoring tools.
+requireFetchMetadata = 1
+
+# cat=basic; type=string; label=Excluded IP addresses: Comma separated list of IP addresses or ranges that are never counted, e.g. your office network. Wildcards and CIDR notation are allowed (192.168.*, 10.0.0.0/8, 2001:db8::/32).
+excludedIps =

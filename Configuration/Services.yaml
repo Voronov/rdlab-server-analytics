@@ -1,0 +1,15 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  RDLAB\ServerAnalytics\:
+    resource: '../Classes/*'
+    exclude: '../Classes/Tracking/Hit.php'
+
+  RDLAB\ServerAnalytics\Middleware\PageviewTracker:
+    public: true
+
+  RDLAB\ServerAnalytics\Middleware\PageviewCollector:
+    public: true
